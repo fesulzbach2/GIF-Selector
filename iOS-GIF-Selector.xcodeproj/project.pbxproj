@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		751497BD2FB50927005EC1C0 /* SDWebImageSwiftUI in Frameworks */ = {isa = PBXBuildFile; productRef = 751497BC2FB50927005EC1C0 /* SDWebImageSwiftUI */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		7514979B2FB4FE27005EC1C0 /* iOS-GIF-Selector.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "iOS-GIF-Selector.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +27,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				751497BD2FB50927005EC1C0 /* SDWebImageSwiftUI in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +70,7 @@
 			);
 			name = "iOS-GIF-Selector";
 			packageProductDependencies = (
+				751497BC2FB50927005EC1C0 /* SDWebImageSwiftUI */,
 			);
 			productName = "iOS-GIF-Selector";
 			productReference = 7514979B2FB4FE27005EC1C0 /* iOS-GIF-Selector.app */;
@@ -94,6 +100,9 @@
 			);
 			mainGroup = 751497922FB4FE27005EC1C0;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				751497BB2FB50927005EC1C0 /* XCRemoteSwiftPackageReference "SDWebImageSwiftUI" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 7514979C2FB4FE27005EC1C0 /* Products */;
 			projectDirPath = "";
@@ -332,6 +341,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		751497BB2FB50927005EC1C0 /* XCRemoteSwiftPackageReference "SDWebImageSwiftUI" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SDWebImage/SDWebImageSwiftUI";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 3.1.4;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		751497BC2FB50927005EC1C0 /* SDWebImageSwiftUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 751497BB2FB50927005EC1C0 /* XCRemoteSwiftPackageReference "SDWebImageSwiftUI" */;
+			productName = SDWebImageSwiftUI;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 751497932FB4FE27005EC1C0 /* Project object */;
 }
