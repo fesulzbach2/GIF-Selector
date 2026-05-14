@@ -110,3 +110,4 @@ Select a simulator (iPhone 16 recommended) and press `Cmd + R`.
 - Xcode 15+
 - iOS 17+
 - Swift 5.9+
+# GIF-Selector
